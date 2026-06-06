@@ -1,6 +1,8 @@
 import pyjokes
 
+
 # print("Hello Amar F2")
+# print("Hello Amar Main")
 
 joke = pyjokes.get_joke()
 print(joke)
